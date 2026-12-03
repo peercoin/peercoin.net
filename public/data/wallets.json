@@ -3,8 +3,8 @@
     {
       "os": "Windows",
       "img": "/img/icons/windows.png",
-      "checksum": "12fd10ef31c36080cf4d881a0c0100f1de1a81b8fcec46d8904cf25f2b2f1b14",
-      "link": "https://github.com/peercoin/peercoin/releases/download/v0.15.2ppc/peercoin-f56b8a1e2b14-win64-setup-unsigned.exe"
+      "checksum": "12af23c0a6fb265b76567c2a3dee5604d41e24c68993a87b69a35e53653312c1",
+      "link": "https://github.com/peercoin/peercoin/releases/download/v0.15.3ppc/peercoin-5de7471cba3e-win64-setup-unsigned.exe"
     },
     {
       "os": "macOS",
@@ -15,8 +15,8 @@
     {
       "os": "Linux",
       "img": "/img/icons/linux.png",
-      "checksum": "259692b2c44bc4ebfba144ea5e88aa08ee3e04b07c39795e39ffc6e31f5a9a26",
-      "link": "https://github.com/peercoin/peercoin/releases/download/v0.15.2ppc/peercoin-f56b8a1e2b14-x86_64-linux-gnu.tar.gz"
+      "checksum": "a4c8f08b1cbaf8bb6ae1bd40b69e2462dfb734542d487317050f45c778b261de",
+      "link": "https://github.com/peercoin/peercoin/releases/download/v0.15.3ppc/peercoin-5de7471cba3e-x86_64-linux-gnu.tar.gz"
     }
   ],
   "other": [
